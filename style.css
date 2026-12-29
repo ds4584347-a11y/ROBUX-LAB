@@ -1,0 +1,269 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #0d0d0f;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    height: 85px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 10%;
+    border-bottom: 1px solid #242428;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.logo span, .hero h1 span {
+    color: #a78bfa;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: #aaa;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: white;
+}
+
+.discord {
+    color: white;
+    text-decoration: none;
+    border: 1px solid #a78bfa;
+    padding: 11px 22px;
+    border-radius: 8px;
+}
+
+.hero {
+    text-align: center;
+    padding: 125px 20px 110px;
+}
+
+.tag {
+    color: #a78bfa;
+    font-size: 12px;
+    letter-spacing: 3px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-size: 65px;
+    line-height: 1.15;
+    margin-bottom: 25px;
+}
+
+.description {
+    color: #999;
+    max-width: 480px;
+    margin: 0 auto 35px;
+    line-height: 1.8;
+}
+
+.button {
+    display: inline-block;
+    background: #a78bfa;
+    color: #111;
+    padding: 15px 30px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.prices, .about {
+    text-align: center;
+    padding: 75px 20px;
+}
+
+.prices h2, .about h2 {
+    font-size: 34px;
+    margin-bottom: 35px;
+}
+
+.price-card {
+    background: #17171b;
+    border: 1px solid #303036;
+    border-radius: 14px;
+    padding: 35px;
+    max-width: 350px;
+    margin: auto;
+}
+
+.price-card h3 {
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.price-card p {
+    color: #a78bfa;
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.price-card a {
+    display: block;
+    background: #a78bfa;
+    color: #111;
+    padding: 13px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.about p {
+    color: #999;
+    line-height: 1.8;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    color: #777;
+    border-top: 1px solid #242428;
+    font-size: 13px;
+}
+
+@media (max-width: 700px) {
+    header {
+        padding: 20px;
+        height: auto;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    nav {
+        gap: 15px;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+}
+
+.catalog-description {
+    color: #999;
+    margin-bottom: 30px;
+}
+
+.catalog-card {
+    background: #17171b;
+    border: 1px solid #303036;
+    border-radius: 16px;
+    max-width: 650px;
+    margin: 0 auto;
+    padding: 25px;
+    text-align: left;
+}
+
+.catalog-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding-bottom: 22px;
+    border-bottom: 1px solid #303036;
+    margin-bottom: 15px;
+}
+
+.catalog-icon {
+    background: #282333;
+    padding: 15px;
+    border-radius: 12px;
+    font-size: 25px;
+}
+
+.catalog-header h3 {
+    margin-bottom: 6px;
+}
+
+.catalog-header p {
+    color: #888;
+    font-size: 13px;
+}
+
+.package {
+    display: grid;
+    grid-template-columns: 1fr auto auto;
+    align-items: center;
+    gap: 15px;
+    padding: 15px 10px;
+    border-bottom: 1px solid #29292e;
+    font-size: 14px;
+}
+
+.package strong {
+    color: #a78bfa;
+    white-space: nowrap;
+}
+
+.package a {
+    background: #282333;
+    color: #c4b5fd;
+    text-decoration: none;
+    padding: 9px 15px;
+    border-radius: 7px;
+    font-size: 12px;
+    transition: 0.2s;
+}
+
+.package a:hover {
+    background: #a78bfa;
+    color: #111;
+}
+
+.package.featured {
+    background: #24202f;
+    border-radius: 9px;
+    margin-top: 8px;
+    border: 1px solid #a78bfa;
+}
+
+.catalog-footer {
+    text-align: center;
+    color: #888;
+    font-size: 12px;
+    margin-top: 22px;
+}
+
+@media (max-width: 500px) {
+    .catalog-card {
+        padding: 12px;
+    }
+
+    .package {
+        gap: 7px;
+        font-size: 12px;
+    }
+
+    .package a {
+        padding: 8px;
+    }
+}
+.logo img {
+    width: 150px;
+    height: 50px;
+    object-fit: contain;
+    display: block;
+}
